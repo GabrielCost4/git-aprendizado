@@ -34,13 +34,7 @@ Caso queira visualizar os commits e o histórico completo do repositório, utili
 git clone https://github.com/GabrielCost4/git-aprendizado.git
 ```
 
-Depois entre na pasta:
-
-```bash
-cd git-aprendizado
-```
-
-E utilize:
+Após baixar o projeto, abra a pasta clonada no VS Code ou terminal e utilize:
 
 ```bash
 git log
